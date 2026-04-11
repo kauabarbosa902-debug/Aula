@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulário</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+            display: flex;
+            justify-content: center;
+            margin-top: 50px;
+        }
+
+        .form-container {
+            background-color: #eee;
+            padding: 20px;
+            border: 2px solid #999;
+            border-radius: 8px;
+            width: 350px;
+        }
+
+        fieldset {
+            border: 1px solid #999;
+            padding: 10px;
+        }
+
+        legend {
+            font-weight: bold;
+        }
+
+        label {
+            display: inline-block;
+            margin-top: 10px;
+        }
+
+        input[type="text"] {
+            width: 90%;
+            padding: 5px;
+            margin-top: 5px;
+        }
+
+        select {
+            margin-top: 10px;
+            padding: 3px;
+        }
+
+        .btn {
+            margin-top: 15px;
+            padding: 5px 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="form-container">
+    <fieldset>
+        <legend>Informações Pessoais:</legend>
+
+        <label>Gênero:</label><br>
+        <input type="radio" name="genero"> Masculino
+        <input type="radio" name="genero"> Feminino
+        <input type="radio" name="genero"> Outro
+        <br><br>
+
+        <label>Nome:</label><br>
+        <input type="text" name="nome">
+
+        <label>Sobrenome:</label><br>
+        <input type="text" name="sobrenome">
+
+        <br>
+        <label>Tamanho:</label><br>
+        <select>
+            <option>Grande</option>
+            <option>Médio</option>
+            <option>Pequeno</option>
+        </select>
+
+        <br>
+        <button class="btn">Enviar</button>
+    </fieldset>
+</div>
+        <br>
+        <button class="btn">Enviar</button>
+    </fieldset>
+</div>
+</body>
+</html>
